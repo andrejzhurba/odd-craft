@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Independent game developer portfolio — browser games, reliable backends and verified game math." />
+  <title>OddCraft — Games engineered to feel alive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OddCraft home">
+      <span class="brand-mark">OC</span><span>OddCraft</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"/></svg>
+      </button>
+      <a class="button button-small" href="#contact">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="top"></div>
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Available for selected projects</p>
+        <h1>Games engineered<br />to <em>feel alive.</em></h1>
+        <p class="hero-lede">I build polished browser games from the math model to the final pixel — with authoritative backends, responsive rendering and measurable results.</p>
+        <div class="hero-actions">
+          <a class="button" href="#demo">Play the demo <span>↘</span></a>
+          <a class="text-link" href="#contact">Start a project <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="game-wrap reveal" id="demo">
+        <div class="game-topbar">
+          <div><span class="live-dot"></span> LIVE BUILD</div>
+          <div>PIXEL ENGINE / 60 FPS</div>
+        </div>
+        <div class="game" aria-label="Playable dice slot demo">
+          <div class="game-glow"></div>
+          <div class="game-title"><span>DICE</span> DROP</div>
+          <div class="reels" aria-live="polite">
+            <div class="reel"><div class="die" data-value="2">⚁</div></div>
+            <div class="reel"><div class="die accent" data-value="5">⚄</div></div>
+            <div class="reel"><div class="die" data-value="3">⚂</div></div>
+          </div>
+          <div class="game-message" aria-live="polite" aria-atomic="true">Match three dice to win</div>
+          <div class="game-controls">
+            <div><span>Balance</span><strong id="balance">1,000</strong></div>
+            <button id="spinButton" type="button">SPIN <small>20</small></button>
+            <div><span>Last win</span><strong id="win">0</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics section-shell" aria-label="Game math">
+      <article class="metric reveal"><span>RTP</span><strong>96.90<small>%</small></strong><p>±0.49pp CI</p></article>
+      <article class="metric reveal"><span>Hit frequency</span><strong>40.35<small>%</small></strong><p>Measured return rate</p></article>
+      <article class="metric reveal"><span>Volatility</span><strong>7.89<small>σ</small></strong><p>Standard deviation / bet</p></article>
+      <article class="metric reveal"><span>Max win</span><strong>6,903<small>×</small></strong><p>15,000× hard cap</p></article>
+      <p class="metrics-note">Calculated across 10,000,000 spins using Monte Carlo simulation.</p>
+    </section>
+
+    <section class="process section-shell" id="process">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / Under the hood</p>
+        <h2>Built on decisions<br />that protect the game.</h2>
+      </div>
+      <div class="decision-list">
+        <article class="decision reveal">
+          <span class="number">01</span>
+          <div><p class="label">The problem</p><h3>Client-side outcomes can be inspected and manipulated.</h3></div>
+          <div><p class="label">The solution</p><p>Server-authoritative CSPRNG produces every result. The browser only renders what the server signs off.</p></div>
+          <p class="impact">Trustworthy outcomes<br />and a smaller attack surface.</p>
+        </article>
+        <article class="decision reveal">
+          <span class="number">02</span>
+          <div><p class="label">The problem</p><h3>Static reels make repeat sessions feel predictable.</h3></div>
+          <div><p class="label">The solution</p><p>A cascade engine clears wins, drops symbols and keeps evaluating until the board settles.</p></div>
+          <p class="impact">More momentum per spin<br />without fake complexity.</p>
+        </article>
+        <article class="decision reveal">
+          <span class="number">03</span>
+          <div><p class="label">The problem</p><h3>Beautiful UI cannot repair broken game economics.</h3></div>
+          <div><p class="label">The solution</p><p>RTP and volatility are simulated before UI release, with repeatable reports for every ruleset.</p></div>
+          <p class="impact">Known risk, explainable math<br />and fewer late surprises.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-shell" id="work">
+      <div class="section-heading horizontal reveal">
+        <div><p class="eyebrow">02 / Selected work</p><h2>Designed to grow.</h2></div>
+        <p>One shipped game today. A system ready for the next release tomorrow.</p>
+      </div>
+      <div class="projects">
+        <article class="project featured reveal">
+          <div class="project-art dice-art" aria-hidden="true"><span>⚄</span><span>⚂</span><span>⚅</span></div>
+          <div class="project-copy">
+            <div class="project-meta"><span>Released / 2026</span><span>Web game</span></div>
+            <h3>Dice Drop</h3>
+            <p>A cascading dice slot with server-authoritative outcomes, responsive PixiJS rendering and proven game math.</p>
+            <div class="tags"><span>PixiJS</span><span>FastAPI</span><span>WebSocket</span></div>
+          </div>
+        </article>
+        <article class="project placeholder reveal">
+          <div class="project-art orbit-art" aria-hidden="true"><span></span></div>
+          <div class="project-copy"><div class="project-meta"><span>Coming soon</span><span>Arcade</span></div><h3>Orbit Run</h3><p>A fast session game built around timing, rhythm and elegant risk.</p><div class="tags"><span>In development</span></div></div>
+        </article>
+        <article class="project placeholder reveal">
+          <div class="project-art grid-art" aria-hidden="true"></div>
+          <div class="project-copy"><div class="project-meta"><span>Coming soon</span><span>Strategy</span></div><h3>Neon Grid</h3><p>A compact strategy prototype where every move reshapes the board.</p><div class="tags"><span>Prototype</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="stack section-shell" id="stack">
+      <p class="eyebrow reveal">03 / Stack & roles</p>
+      <div class="stack-row reveal">
+        <span>Python / FastAPI</span><span>WebSocket</span><span>PixiJS</span><span>Game math</span><span>Monte Carlo</span><span>Product UI</span>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <p class="eyebrow reveal">04 / Contact</p>
+      <div class="contact-grid reveal">
+        <h2>Have a game<br />worth building?</h2>
+        <div>
+          <p>Tell me where you are now and what “ready to ship” needs to mean for your project.</p>
+          <div class="contact-links">
+            <a href="mailto:hello@example.com">Email <span>↗</span></a>
+            <a href="#" aria-label="Upwork profile placeholder">Upwork <span>↗</span></a>
+            <a href="#" aria-label="LinkedIn profile placeholder">LinkedIn <span>↗</span></a>
+          </div>
+          <p class="contact-note">Replace placeholder links before deployment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section-shell"><span>© 2026 OddCraft</span><span>Independent game development</span><a href="#top">Back to top ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
